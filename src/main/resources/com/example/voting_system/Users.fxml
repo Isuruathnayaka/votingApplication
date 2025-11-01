@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.voting_system.Controller.UserController">
+   <children>
+      <Label layoutX="230.0" layoutY="47.0" text="User Controoller">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtUsername" layoutX="226.0" layoutY="123.0" promptText="useer name" />
+      <RadioButton fx:id="optionA" layoutX="82.0" layoutY="192.0" mnemonicParsing="false" text="Option A" />
+      <RadioButton fx:id="optionB" layoutX="266.0" layoutY="192.0" mnemonicParsing="false" text="Option B" />
+      <RadioButton fx:id="optionC" layoutX="423.0" layoutY="192.0" mnemonicParsing="false" text="Option C" />
+      <Button layoutX="266.0" layoutY="238.0" mnemonicParsing="false" onAction="#btnVote" text="Vote" />
+      <Button layoutX="509.0" layoutY="340.0" mnemonicParsing="false" onAction="#btnAddUser" text="Add User" />
+   </children>
+</AnchorPane>

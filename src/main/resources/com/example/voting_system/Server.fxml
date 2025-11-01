@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.voting_system.Controller.ServerController">
+   <children>
+      <Label layoutX="255.0" layoutY="14.0" text="Server">
+         <font>
+            <Font name="System Bold" size="30.0" />
+         </font>
+      </Label>
+      <ListView fx:id="username" layoutX="14.0" layoutY="75.0" prefHeight="319.0" prefWidth="138.0" />
+      <ListView fx:id="vote" layoutX="207.0" layoutY="75.0" prefHeight="319.0" prefWidth="138.0" />
+   </children>
+</AnchorPane>
